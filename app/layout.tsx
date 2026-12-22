@@ -20,7 +20,11 @@ export const metadata: Metadata = {
   title: "Build World Constructions",
   description:
     "Build World Constructions is an ISO 9001:2015 certified construction company delivering structural engineering, architectural excellence, and turnkey projects across South India and the Middle East.",
-};
+    metadataBase:new URL("https://buildworld.in"),
+  verification:{
+    google:"UwiqeXO5jlaMmHCUQTqLe7Dk9fS3F5Jt9rMosusDQmQ"
+  }
+  };
 
 export default function RootLayout({
   children,
