@@ -5,6 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import ImagePreloader from "@/components/ImagePreloader";
+import { GoogleTagManager } from "@next/third-parties/google";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -36,6 +37,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+    <GoogleTagManager gtmId="GTM-5DSRWD6V" />
       <body className="min-h-full flex flex-col bg-[#06070a] font-sans text-white">
         <ImagePreloader />
         <Navigation />
